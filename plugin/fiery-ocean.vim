@@ -1,0 +1,1 @@
+command! FieryOcean colorscheme fiery-ocean
